@@ -3,12 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fitur Pesan - praktikum-kolaborasi-aska</title>
+    <title>Praktikum Kolaborasi - praktikum-kolaborasi-aska</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <h1 id="judulUtama">Halaman Awal</h1>
+        <nav>
+            <a href="#beranda">Beranda</a> |
+            <a href="#profil">Profil</a> |
+            <a href="#pesan">Pesan</a>
+        </nav>
+    </header>
+
     <main>
-        <section>
+        <section id="profil">
+            <div class="kartu-profil">
+                <h2>Profil Pengembang</h2>
+                <p>Developer A: awann260-tech</p>
+                <p>Developer B: AndraRF-25</p>
+            </div>
+        </section>
+
+        <section id="pesan">
             <article id="kotak-pesan">
                 <h2>Status Pesan</h2>
                 <p id="pesanStatus">Sedang Memuat...</p>
@@ -16,7 +33,12 @@
         </section>
     </main>
 
+    <footer>
+        <p>&copy; 2026 Praktikum Kolaborasi - awann260-tech &amp; AndraRF-25</p>
+    </footer>
+
     <script>
+        document.getElementById("judulUtama").textContent = "Selamat Datang Siswa";
         document.getElementById("pesanStatus").textContent = "Data Berhasil Disimpan";
     </script>
 </body>
